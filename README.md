@@ -20,7 +20,7 @@ The extension has no runtime dependencies. Development dependencies provide form
 
 1. Open `chrome://extensions` in Chrome.
 2. Enable **Developer mode**.
-3. Click **Load unpacked** and select `/Users/since/projects/difffind-chrome-extension` (the directory containing `manifest.json`, not the ZIP or `dist`).
+3. Click **Load unpacked** and select `<project_home>/difffind-chrome-extension` (the directory containing `manifest.json`, not the ZIP or `dist`).
 4. Pin **DiffFind Launcher** using Chrome's extensions menu.
 5. Click its toolbar icon, then **Open DiffFind** in the popup.
 
