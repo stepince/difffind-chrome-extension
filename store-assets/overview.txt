@@ -1,26 +1,25 @@
-DiffFind Launcher
+DiffFind Launcher opens DiffFind in its own dedicated window from the Chrome toolbar, or takes you back to the window you already have open. Learn more at https://difffind.com. It works with the hosted app or your own self-hosted instance.
 
-Find what changed. Understand what matters.
+DiffFind compares text, documents, PDFs and API responses with exact diffs and optional AI explanations: find what changed, understand what matters.
 
-Open DiffFind in its own dedicated window straight from the Chrome toolbar. Launch again and you return to the same window, with your current comparison exactly as you left it. Close the window and the next launch opens a fresh one.
+FEATURES
+• One-click access to DiffFind from the Chrome toolbar
+• Opens in a focused, app-style window, separate from your tabs
+• Launching again returns you to your existing window, with no duplicates and your comparison as you left it
+• Self-hosting support: point the extension at your own DiffFind instance (for example https://difffind.example.com) from the Configure page
+• No account needed for the extension, no tracking, no extra permissions
 
-Features
-• One click from the toolbar opens DiffFind in a focused, app-style window
-• Re-launching restores and focuses your existing window instead of opening duplicates
-• Self-hosting friendly: set your own DiffFind address (for example https://difffind.example.com) in the Configure page, or reset to the default
-• No accounts, no tracking, no extra permissions
+HOW TO USE
+1. Click the DiffFind icon in the toolbar, then Open DiffFind.
+2. Self-hosting? Click Configure, enter your DiffFind URL, and Save.
 
-How to use
-1. Click the DiffFind icon in the Chrome toolbar, then Open DiffFind.
-2. Self-hosting? Click Configure in the popup, enter your DiffFind URL, and Save.
+ABOUT THIS EXTENSION
+This is a lightweight launcher. Comparisons run in the DiffFind web application, either the hosted version at https://app.difffind.com or your own instance, and need a connection to that site. The extension does not read page content, browsing history, documents or AI-provider keys.
 
-About this extension
-This is a lightweight launcher. Comparisons run in the DiffFind web application, either the hosted version at https://app.difffind.com or your own instance, and require a connection to that site. The extension does not read page content, browsing history, documents, or AI-provider keys.
-
-Links
+LINKS
 Website: https://difffind.com
 Web app: https://app.difffind.com
 Support: support@difffind.com
 
-Permission
+PERMISSION
 storage: remembers the ID of your DiffFind window for the current browser session and the site URL you configure. Nothing is sent anywhere by the extension.
