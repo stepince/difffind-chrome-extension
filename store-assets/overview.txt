@@ -17,5 +17,10 @@ How to use
 About this extension
 This is a lightweight launcher. Comparisons run in the DiffFind web application, either the hosted version at https://app.difffind.com or your own instance, and require a connection to that site. The extension does not read page content, browsing history, documents, or AI-provider keys.
 
+Links
+Website: https://difffind.com
+Web app: https://app.difffind.com
+Support: support@difffind.com
+
 Permission
 storage: remembers the ID of your DiffFind window for the current browser session and the site URL you configure. Nothing is sent anywhere by the extension.
